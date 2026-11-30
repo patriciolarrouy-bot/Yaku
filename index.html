@@ -34,6 +34,7 @@
                     <li><a href="#catalogo" class="filter-btn" data-category="Suplementos">Suplementos</a></li>
                     <li><a href="#catalogo" class="filter-btn" data-category="Sin-TACC">Sin TACC</a></li>
                     <li><a href="#catalogo" class="filter-btn" data-category="Otros">Otros</a></li>
+                     <li><a href="#catalogo" class="filter-btn" data-category="Promos">Promos</a></li>
                 </ul>
             </nav>
 
@@ -112,7 +113,7 @@
     <script>
         const productos = [
             // Aceites y Otros
-            { id: 1, nombre: "aceite-de-almendras", categoria: "Otros", precio1kg: 8800, precio500g: 0, precio250g: 0, imagen: "aceite-de-almendras.jpg" },
+            { id: 1, nombre: "aceite-de-almendras", categoria: "Otros", precio1kg: 11760, precio500g: 0, precio250g: 0, imagen: "aceite-de-almendras.jpg" },
             { id: 2, nombre: "aceite-de-cannabis-30ml", categoria: "Otros", precio1kg: 16275, precio500g: 0, precio250g: 0, imagen: "aceite-de-cannabis-30ml.jpeg" },
             { id: 3, nombre: "aceite-de-coco-360cc-coconut", categoria: "Otros", precio1kg: 17535, precio500g: 0, precio250g: 0, imagen: "aceite-de-coco-360cc-Coconut.jpeg" },
             { id: 4, nombre: "aceite-de-oliva-500cc", categoria: "Otros", precio1kg: 11445, precio500g: 0, precio250g: 0, imagen: "aceite-de-oliva-500cc.jpg" },
@@ -130,11 +131,11 @@
             { id: 14, nombre: "curry", categoria: "Condimentos", precio1kg: 11760, precio500g: 6825, precio250g: 3990, imagen: "curry.jpg" },
             { id: 15, nombre: "jengibre-en-polvo", categoria: "Condimentos", precio1kg: 16380, precio500g: 9450, precio250g: 5460, imagen: "https://images.unsplash.com/photo-1615485290382-441e4d049cb5?w=500&auto=format&fit=crop&q=60" },
             { id: 16, nombre: "orégano", categoria: "Condimentos", precio1kg: 10500, precio500g: 6090, precio250g: 3570, imagen: "orégano.jpg" },
-            { id: 17, nombre: "pimentón", categoria: "Condimentos", precio1kg: 10500, precio500g: 6090, precio250g: 3570, imagen: "pimentón.jpg" },
+            { id: 17, nombre: "pimentón", categoria: "Condimentos", precio1kg: 13440, precio500g: 7770, precio250g: 4515, imagen: "pimentón.jpg" },
             { id: 18, nombre: "pimienta-blanca-en-grano", categoria: "Condimentos", precio1kg: 62370, precio500g: 36225, precio250g: 21000, imagen: "pimienta-blanca-en-grano.jpg" },
             { id: 19, nombre: "pimienta-blanca-molida", categoria: "Condimentos", precio1kg: 20055, precio500g: 11655, precio250g: 6720, imagen: "pimienta-blanca-molida.jpg" },
             { id: 20, nombre: "pimienta-negra-molida", categoria: "Condimentos", precio1kg: 13545, precio500g: 7875, precio250g: 4620, imagen: "pimienta-negra-molida.jpg" },
-            { id: 21, nombre: "provenzal", categoria: "Condimentos", precio1kg: 11130, precio500g: 6405, precio250g: 3675, imagen: "provenzal.jpg" },
+            { id: 21, nombre: "provenzal", categoria: "Condimentos", precio1kg: 11655, precio500g: 6720, precio250g: 3885, imagen: "provenzal.jpg" },
 
             // Frutos Secos
             { id: 22, nombre: "almendras-con-chocolate", categoria: "Frutos-Secos", precio1kg: 48615, precio500g: 28245, precio250g: 16380, imagen: "almendras-con-chocolate.JPG" },
@@ -145,7 +146,7 @@
             { id: 27, nombre: "maní-con-sal", categoria: "Frutos-Secos", precio1kg: 5040, precio500g: 2940, precio250g: 1680, imagen: "maní-con-sal.webp" },
             { id: 28, nombre: "mani-en-vaina", categoria: "Frutos-Secos", precio1kg: 6405, precio500g: 3675, precio250g: 2100, imagen: "mani-en-vaina.jpeg" },
             { id: 29, nombre: "mani-sin-sal", categoria: "Frutos-Secos", precio1kg: 5565, precio500g: 3255, precio250g: 1890, imagen: "mani-sin-sal.jpeg" },
-            { id: 30, nombre: "nueces-mariposa", categoria: "Frutos-Secos", precio1kg: 24885, precio500g: 14385, precio250g: 8295, imagen: "nueces-mariposa.jpg" },
+            { id: 30, nombre: "nueces-mariposa", categoria: "Frutos-Secos", precio1kg: 28035, precio500g: 16275, precio250g: 9450, imagen: "nueces-mariposa.jpg" },
             { id: 31, nombre: "pistaccio-pelado-natural", categoria: "Frutos-Secos", precio1kg: 11445, precio500g: 6615, precio250g: 3885, imagen: "pistacho-pelado-natural.jpeg" },
 
             // Cereales
@@ -160,12 +161,12 @@
 
             // Mixes
             { id: 41, nombre: "mix-cervecero-(maíz-frito,-maní-salado,-girasol,-zapallo,-mani-chino)", categoria: "Mixes", precio1kg: 10710, precio500g: 6195, precio250g: 3570, imagen: "mix-cervecero-.jpg" },
-            { id: 42, nombre: "mix-clásico-(nueces,-almendras,-castañas,-mani-y-pasas-de-uva)", categoria: "Mixes", precio1kg: 20895, precio500g: 12075, precio250g: 7035, imagen: "mix-clásico.jpg" },
-            { id: 43, nombre: "mix-económico-(pasas,-mani,-nueces-y-almendras)", categoria: "Mixes", precio1kg: 12495, precio500g: 7245, precio250g: 4200, imagen: "mix-económico.jpg" },
-            { id: 45, nombre: "mix-patagónico-(nueces,-almendras,-castañas-y-arándanos)", categoria: "Mixes", precio1kg: 29610, precio500g: 17220, precio250g: 9975, imagen: "mix-patagónico.jpg" },
-            { id: 46, nombre: "mix-premium-(nueces,-almendras,-castañas-y-avellanas)", categoria: "Mixes", precio1kg: 37485, precio500g: 21735, precio250g: 12600, imagen: "mix-premium.jpg" },
-            { id: 47, nombre: "mix-seco-(nueces,-almendras-y-castañas-de-cajú)", categoria: "Mixes", precio1kg: 25410, precio500g: 14700, precio250g: 8505, imagen: "mix-seco.jpg" },
-            { id: 48, nombre: "mix-tropical-(nueces,-almendras,-banana,-maní-y-pasas-de-uva)", categoria: "Mixes", precio1kg: 19530, precio500g: 11340, precio250g: 6615, imagen: "mix-tropical.jpg" },
+            { id: 42, nombre: "mix-clásico-(nueces,-almendras,-castañas,-mani-y-pasas-de-uva)", categoria: "Mixes", precio1kg: 21630, precio500g: 12495, precio250g: 7245, imagen: "mix-clásico.jpg" },
+            { id: 43, nombre: "mix-económico-(pasas,-mani,-nueces-y-almendras)", categoria: "Mixes", precio1kg: 13020, precio500g: 7560, precio250g: 4410, imagen: "mix-económico.jpg" },
+            { id: 45, nombre: "mix-patagónico-(nueces,-almendras,-castañas-y-arándanos)", categoria: "Mixes", precio1kg: 31080, precio500g: 18060, precio250g: 10500, imagen: "mix-patagónico.jpg" },
+            { id: 46, nombre: "mix-premium-(nueces,-almendras,-castañas-y-avellanas)", categoria: "Mixes", precio1kg: 38430, precio500g: 22260, precio250g: 12915, imagen: "mix-premium.jpg" },
+            { id: 47, nombre: "mix-seco-(nueces,-almendras-y-castañas-de-cajú)", categoria: "Mixes", precio1kg: 26460, precio500g: 15330, precio250g: 8925, imagen: "mix-seco.jpg" },
+            { id: 48, nombre: "mix-tropical-(nueces,-almendras,-banana,-maní-y-pasas-de-uva)", categoria: "Mixes", precio1kg: 20160, precio500g: 11655, precio250g: 6720, imagen: "mix-tropical.jpg" },
 
             // Harinas
             { id: 49, nombre: "harina-de-algarroba-negra", categoria: "Harinas", precio1kg: 10920, precio500g: 6300, precio250g: 3675, imagen: "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=500&auto=format&fit=crop&q=60" },
@@ -210,7 +211,7 @@
             { id: 82, nombre: "chips-de-chocolate", categoria: "Otros", precio1kg: 14700, precio500g: 8505, precio250g: 4935, imagen: "chips-de-chocolate.webp" },
             { id: 83, nombre: "ciruelas", categoria: "Otros", precio1kg: 14595, precio500g: 8505, precio250g: 4935, imagen: "ciruelas .jpeg" },
             { id: 84, nombre: "dátiles-argelia", categoria: "Otros", precio1kg: 9975, precio500g: 5775, precio250g: 3360, imagen: "dátiles-argelia.JPG" },
-            { id: 85, nombre: "lenteja", categoria: "Otros", precio1kg: 3675, precio500g: 2100, precio250g: 1260, imagen: "lentejas.jpg" },
+            { id: 85, nombre: "lenteja", categoria: "Otros", precio1kg: 4095, precio500g: 2415, precio250g: 1365, imagen: "lentejas.jpg" },
             { id: 86, nombre: "lenteja-turca", categoria: "Otros", precio1kg: 10920, precio500g: 6300, precio250g: 3675, imagen: "lentejas.jpg" },
             { id: 87, nombre: "maní-con-chocolate", categoria: "Otros", precio1kg: 25830, precio500g: 15015, precio250g: 8715, imagen: "maní-con-chocolate.JPG" },
             { id: 88, nombre: "nuevo-mix-pan-dulce", categoria: "Otros", precio1kg: 22575, precio500g: 13125, precio250g: 7665, imagen: "nuevo-mix-pan-dulce-(fruta-escurrida,-frutos-secos,-pasas-de-uva).jpeg" },
@@ -219,7 +220,6 @@
             { id: 91, nombre: "pasas-rubias", categoria: "Otros", precio1kg: 14595, precio500g: 8505, precio250g: 4935, imagen: "pasas rubias.jpeg" },
             { id: 92, nombre: "sal-rosa-del-himalaya", categoria: "Otros", precio1kg: 3990, precio500g: 2310, precio250g: 1365, imagen: "https://images.unsplash.com/photo-1518110905587-dc8c5581373e?w=500&auto=format&fit=crop&q=60" },
             { id: 93, nombre: "salvado-de-avena", categoria: "Otros", precio1kg: 4305, precio500g: 2520, precio250g: 1470, imagen: "https://images.unsplash.com/photo-1586201375761-83865001e31c?w=500&auto=format&fit=crop&q=60" },
-            { id: 94, nombre: "soja-texturizada", categoria: "Otros", precio1kg: 4620, precio500g: 2730, precio250g: 1575, imagen: "soja-texturizada.JPG" },
             { id: 95, nombre: "tomates-secos", categoria: "Otros", precio1kg: 23520, precio500g: 13650, precio250g: 7875, imagen: "tomates-secos.jpeg" },
             { id: 96, nombre: "tutucas", categoria: "Otros", precio1kg: 8190, precio500g: 4725, precio250g: 2730, imagen: "https://images.unsplash.com/photo-1584776296944-ab6fb5763d75?w=500&auto=format&fit=crop&q=60" },
 
@@ -227,7 +227,14 @@
             { id: 97, nombre: "premezcla-universal-sin-gluten", categoria: "Sin-TACC", precio500g: 10193, imagen: "premezcla-universal-sin-gluten.webp" },
             { id: 98, nombre: "harina-integral-de-trigo-sarraceno-sin-gluten", categoria: "Sin-TACC", precio1kg: 18732, imagen: "harina-integral-de-trigo-sarraceno-sin-gluten.webp" },
             { id: 99, nombre: "bizcochuelo-chocolate-sin-gluten", categoria: "Sin-TACC", precio500g: 10193, imagen: "bizcochuelo-chocolate-sin-gluten.webp" },
-            { id: 100, nombre: "avena-instantanea-sin-gluten", categoria: "Sin-TACC", precio500g: 9899, imagen: "avena-instantanea-sin-gluten.webp" }
+            { id: 100, nombre: "avena-instantanea-sin-gluten", categoria: "Sin-TACC", precio500g: 9899, imagen: "avena-instantanea-sin-gluten.webp" },
+
+            // Promos
+            { id: 101, nombre: "semilla-de-cacao", categoria: "Promos", precio1kg: 51555 precio500g: 29925, precio250g: 16500, imagen: "semilla-de-caco.png" },
+            { id: 102, nombre: "girasol", categoria: "Promos", precio1kg: 5400 precio500g: 3255, precio250g: 1890, imagen: "semilla-de-caco.png" },
+            { id: 94, nombre: "soja-texturizada", categoria: "Promos", precio1kg: $ 3.500, precio500g: 2100, precio250g: 1260, imagen: "soja-texturizada.JPG" },
+            { id: 103, nombre: "lentejas-de-chocolate", categoria: "Promos", precio1kg: 18200 precio500g: 11130, precio250g: 6405, imagen: "semilla-de-caco.png" },
+            
         ];
 
         let carrito = [];
