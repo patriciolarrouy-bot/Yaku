@@ -25,6 +25,7 @@
             <nav class="nav-menu" id="nav-menu">
                 <ul>
                     <li><a href="#catalogo" class="filter-btn active" data-category="all">Todos</a></li>
+                    <li><a href="#catalogo" class="filter-btn" data-category="Promos">Promos</a></li>
                     <li><a href="#catalogo" class="filter-btn" data-category="Frutos-Secos">Frutos Secos</a></li>
                     <li><a href="#catalogo" class="filter-btn" data-category="Mixes">Mixes</a></li>
                     <li><a href="#catalogo" class="filter-btn" data-category="Cereales">Cereales</a></li>
@@ -34,7 +35,6 @@
                     <li><a href="#catalogo" class="filter-btn" data-category="Suplementos">Suplementos</a></li>
                     <li><a href="#catalogo" class="filter-btn" data-category="Sin-TACC">Sin TACC</a></li>
                     <li><a href="#catalogo" class="filter-btn" data-category="Otros">Otros</a></li>
-                    
                 </ul>
             </nav>
 
@@ -112,6 +112,14 @@
     <!-- LÓGICA JAVASCRIPT -->
     <script>
         const productos = [
+            // Promos
+            { id: 101, nombre: "promo-almendras-con-chocolate", categoria: "Promos", precio1kg: 33600, precio500g: 20475, precio250g: 11865, imagen: "almendrasconchoco.jpeg" },
+            { id: 102, nombre: "pasas-con-chocolate", categoria: "Promos", precio1kg: 27300, precio500g: 16590, precio250g: 9660, imagen: "pasasconchoco.jpeg" },
+            { id: 103, nombre: "promo-maní-garrapiñada", categoria: "Promos", precio1kg: 7600, precio500g: 4620, precio250g: 2730, imagen: "garrapiñada.jpeg" },
+            { id: 104, nombre: "jengibre-en-polvo", categoria: "Promos", precio1kg: 15600, precio500g: 9450, precio250g: 5460, imagen: "jengibre.jpeg" },
+            { id: 105, nombre: "promo-fruta-escurrida-para-pan-dulce", categoria: "Promos", precio1kg: 6100, precio500g: 3675, precio250g: 2100, imagen: "nuevo-mix-pan-dulce.jpeg" },
+            { id: 106, nombre: "lentejas-de-chocolate-tipo-rocklets", categoria: "Promos", precio1kg: 21900, precio500g: 13335, precio250g: 7770, imagen: "lentejaconchoco.jpeg" },
+
             // Aceites y Otros
             { id: 1, nombre: "aceite-de-almendras", categoria: "Otros", precio1kg: 11760, precio500g: 0, precio250g: 0, imagen: "aceite-de-almendras.jpg" },
             { id: 2, nombre: "aceite-de-cannabis-30ml", categoria: "Otros", precio1kg: 16275, precio500g: 0, precio250g: 0, imagen: "aceite-de-cannabis-30ml.jpeg" },
@@ -138,7 +146,7 @@
             { id: 21, nombre: "provenzal", categoria: "Condimentos", precio1kg: 11655, precio500g: 6720, precio250g: 3885, imagen: "provenzal.jpg" },
 
             // Frutos Secos
-            { id: 22, nombre: "almendras-con-chocolate", categoria: "Frutos-Secos", precio1kg: $ 33.600, precio500g: 20475, precio250g: 11865, imagen: "almendras-con-chocolate.JPG" },
+            { id: 22, nombre: "almendras-con-chocolate", categoria: "Frutos-Secos", precio1kg: 33600, precio500g: 20475, precio250g: 11865, imagen: "almendras-con-chocolate.JPG" },
             { id: 23, nombre: "almendras-premium", categoria: "Frutos-Secos", precio1kg: 42315, precio500g: 24570, precio250g: 14280, imagen: "almendras-premium.JPG" },
             { id: 24, nombre: "avellanas", categoria: "Frutos-Secos", precio1kg: 46200, precio500g: 26775, precio250g: 15540, imagen: "avellanas.jpg" },
             { id: 25, nombre: "castañas-cajú-saladas-y-tostadas", categoria: "Frutos-Secos", precio1kg: 26355, precio500g: 15330, precio250g: 8925, imagen: "castañas-cajú-saladas-y-tostadas.jpeg" },
@@ -214,7 +222,7 @@
             { id: 85, nombre: "lenteja", categoria: "Otros", precio1kg: 4095, precio500g: 2415, precio250g: 1365, imagen: "lentejas.jpg" },
             { id: 86, nombre: "lenteja-turca", categoria: "Otros", precio1kg: 10920, precio500g: 6300, precio250g: 3675, imagen: "lentejas.jpg" },
             { id: 87, nombre: "maní-con-chocolate", categoria: "Otros", precio1kg: 20160, precio500g: 11655, precio250g: 6720, imagen: "maní-con-chocolate.JPG" },
-            { id: 88, nombre: "nuevo-mix-pan-dulce-(fruta-escurrida,-frutos-secos,-pasas-de-uva)", categoria: "Otros", precio1kg: $ 6100, precio500g: 3675, precio250g: 2100, imagen: "nuevo-mix-pan-dulce.jpeg" },
+            { id: 88, nombre: "nuevo-mix-pan-dulce-(fruta-escurrida,-frutos-secos,-pasas-de-uva)", categoria: "Otros", precio1kg: 6100, precio500g: 3675, precio250g: 2100, imagen: "nuevo-mix-pan-dulce.jpeg" },
             { id: 89, nombre: "nuez-con-cáscara", categoria: "Otros", precio1kg: 14280, precio500g: 8295, precio250g: 4830, imagen: "nuez-con-cáscara.jpeg" },
             { id: 90, nombre: "pasas-de-uva-flame-y-jumbo", categoria: "Otros", precio1kg: 7455, precio500g: 4305, precio250g: 2520, imagen: "pasas-de-uva-flame-y-jumbo.jpeg" },
             { id: 91, nombre: "pasas-rubias", categoria: "Otros", precio1kg: 14595, precio500g: 8505, precio250g: 4935, imagen: "pasas rubias.jpeg" },
@@ -227,8 +235,7 @@
             { id: 97, nombre: "premezcla-universal-sin-gluten", categoria: "Sin-TACC", precio500g: 10193, imagen: "premezcla-universal-sin-gluten.webp" },
             { id: 98, nombre: "harina-integral-de-trigo-sarraceno-sin-gluten", categoria: "Sin-TACC", precio1kg: 18732, imagen: "harina-integral-de-trigo-sarraceno-sin-gluten.webp" },
             { id: 99, nombre: "bizcochuelo-chocolate-sin-gluten", categoria: "Sin-TACC", precio500g: 10193, imagen: "bizcochuelo-chocolate-sin-gluten.webp" },
-            { id: 100, nombre: "avena-instantanea-sin-gluten", categoria: "Sin-TACC", precio500g: 9899, imagen: "avena-instantanea-sin-gluten.webp" }         
-            
+            { id: 100, nombre: "avena-instantanea-sin-gluten", categoria: "Sin-TACC", precio500g: 9899, imagen: "avena-instantanea-sin-gluten.webp" }
         ];
 
         let carrito = [];
